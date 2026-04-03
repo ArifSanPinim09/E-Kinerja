@@ -1,0 +1,23 @@
+<svg width="240" height="80" viewBox="0 0 240 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Modern Icon Background with Gradient -->
+<defs>
+    <linearGradient id="iconGradient" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#465FFF"/>
+        <stop offset="100%" stop-color="#3641F5"/>
+    </linearGradient>
+</defs>
+
+<!-- Icon Container -->
+<rect width="80" height="80" rx="20" fill="url(#iconGradient)"/>
+
+<!-- Performance Chart Icon -->
+<path d="M24 56V44" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M40 56V32" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M56 56V24" stroke="white" stroke-width="5" stroke-linecap="round"/>
+
+<!-- Star Icon (Excellence) -->
+<path d="M40 16L43 25L52 28L43 31L40 40L37 31L28 28L37 25L40 16Z" fill="white" fill-opacity="0.95"/>
+
+<!-- Text - White color for better visibility on dark background -->
+<text x="95" y="50" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="36" font-weight="700" fill="white" letter-spacing="-0.03em">E-Kinerja</text>
+</svg>

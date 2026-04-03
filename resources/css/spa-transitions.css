@@ -1,0 +1,65 @@
+/* SPA Navigation Transitions */
+
+#main-content {
+    transition: opacity 0.2s ease-in-out;
+}
+
+#main-content.spa-loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* Loading overlay */
+#spa-loading-overlay {
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Smooth content transition */
+.spa-content-enter {
+    animation: contentEnter 0.3s ease-out;
+}
+
+@keyframes contentEnter {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Progress bar for page loading */
+.spa-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(to right, #3b82f6, #8b5cf6);
+    transform-origin: left;
+    z-index: 99999;
+    animation: progressBar 1s ease-in-out;
+}
+
+@keyframes progressBar {
+    0% {
+        transform: scaleX(0);
+    }
+    50% {
+        transform: scaleX(0.7);
+    }
+    100% {
+        transform: scaleX(1);
+    }
+}

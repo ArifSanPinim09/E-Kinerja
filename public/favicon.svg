@@ -1,0 +1,20 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Modern Icon Background with Gradient - No white background -->
+<defs>
+    <linearGradient id="iconGradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#465FFF"/>
+        <stop offset="100%" stop-color="#3641F5"/>
+    </linearGradient>
+</defs>
+
+<!-- Icon Container - Full size -->
+<rect width="32" height="32" rx="8" fill="url(#iconGradient)"/>
+
+<!-- Performance Chart Icon -->
+<path d="M9 23V18" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M16 23V12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M23 23V9" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- Star Icon (Excellence) -->
+<path d="M16 5L17.5 9.5L22 11L17.5 12.5L16 17L14.5 12.5L10 11L14.5 9.5L16 5Z" fill="white"/>
+</svg>
